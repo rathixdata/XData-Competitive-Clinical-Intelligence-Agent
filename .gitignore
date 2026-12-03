@@ -53,3 +53,6 @@ override.tf.json
 
 # ---- local services
 dump.rdb
+
+# ---- protein_design run outputs
+runs/
